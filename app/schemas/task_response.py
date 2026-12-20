@@ -1,4 +1,4 @@
-from pydantic import BaseModel, Field
+from pydantic import BaseModel, Field, ConfigDict
 from datetime import datetime
 from enum import Enum
 
@@ -9,6 +9,7 @@ class TaskStatus(str, Enum):
     COMPLETED = "Finalizada"
 
 class TaskResponse(BaseModel):
+    model_config = ConfigDict(from_attributes=True)
     id: int = Field(frozen=True)
     name: str = Field(min_length=3)
     description: str | None = Field(default=None)
