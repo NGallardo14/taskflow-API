@@ -21,10 +21,11 @@ TaskFlow API es una API REST para la gestión de tareas.
 |---|---|---|---|
 | GET | /tasks | Obtiene todas las tareas | DESARROLLADO |
 | POST | /tasks | Crea una tarea nueva | DESARROLLADO |
-| GET | /task/{id} | Obtiene una tarea por su ID | EN DESARROLLO |
-| PUT | /task/{id} | Actualiza una tarea por su ID | EN DESARROLLO | 
-| PATCH | /task/{id} | Actualiza parcialmente una tarea por su ID | EN DESARROLLO |
-| DELETE | /task/{id} | Elimmina una tarea por su ID | EN DESARROLLO |
+| GET | /task/{id} | Obtiene una tarea por su ID | DESARROLLADO |
+| PUT | /task/{id} | Actualiza una tarea por su ID | DESARROLLADO | 
+| PATCH | /task/{id} | Actualiza parcialmente una tarea por su ID | DESARROLLADO |
+| DELETE | /task/{id} | Elimmina una tarea por su ID | DESARROLLADO |
+| PATCH | /task/{id}/status | Actualiza el status de una tarea por su ID | DESARROLLADO |
 
 ## 📝 ATRIBUTOS DE TAREA 
 | CAMPO | TIPO | DESCRIPCIÓN | 
